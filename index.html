@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>МБОУ СОШ № 15 имени Пяти Героев Советского Союза — Хабаровск</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <script>
+    // Применяем сохранённую тему до первой отрисовки — без вспышки светлого фона.
+    (function () {
+      try {
+        var saved = localStorage.getItem('school15-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-num">15</span>
+        <span class="logo-text">
+          <span class="logo-top">МБОУ СОШ</span>
+          <span class="logo-sub">г. Хабаровск</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about"     class="nav-link">О школе</a>
+        <a href="#admission" class="nav-link">Поступление</a>
+        <a href="#numbers"   class="nav-link">Цифры</a>
+        <a href="#schedule"  class="nav-link">Звонки</a>
+        <a href="#news"      class="nav-link">Новости</a>
+        <a href="#links"     class="nav-link">Полезные ссылки</a>
+        <a href="#staff"     class="nav-link">Педагоги</a>
+        <a href="#contact"   class="nav-link">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему">
+          <span class="theme-toggle-icons" aria-hidden="true">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+        </button>
+        <button class="burger" aria-label="Меню" aria-expanded="false" id="burger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <a href="#about"     class="nav-link" tabindex="-1">О школе</a>
+    <a href="#admission" class="nav-link" tabindex="-1">Поступление</a>
+    <a href="#numbers"   class="nav-link" tabindex="-1">Цифры</a>
+    <a href="#schedule"  class="nav-link" tabindex="-1">Звонки</a>
+    <a href="#news"      class="nav-link" tabindex="-1">Новости</a>
+    <a href="#links"     class="nav-link" tabindex="-1">Полезные ссылки</a>
+    <a href="#staff"     class="nav-link" tabindex="-1">Педагоги</a>
+    <a href="#contact"   class="nav-link" tabindex="-1">Контакты</a>
+  </div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Школа № 15">
+      <div class="hero-content">
+        <p class="hero-badge">г. Хабаровск · Основана 6 июля 1962</p>
+        <h1 class="hero-title">
+          <span class="line">Школа,</span>
+          <span class="line">которой</span>
+          <span class="line">гордятся</span>
+        </h1>
+        <p class="hero-desc">
+          МБОУ «СОШ № 15 имени Пяти Героев Советского Союза» — место, где знания,
+          творчество и спорт объединяются ради будущего каждого ребёнка.
+        </p>
+        <div class="hero-actions">
+          <a href="#admission" class="btn btn-primary">Поступление 2026</a>
+          <a href="#about" class="btn btn-outline">О школе</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="school-card">
+          <span class="school-card-ribbon" aria-hidden="true"></span>
+          <div class="school-card-top">
+            <span class="school-card-kicker">МБОУ СОШ</span>
+            <span class="school-card-index">№ 15</span>
+          </div>
+
+          <div class="school-card-emblem">
+            <svg viewBox="0 0 160 96" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Открытая книга">
+              <path d="M80 24v56" />
+              <path d="M80 24C66 15 46 14 24 20v52c22-6 42-5 56 4" />
+              <path d="M80 24c14-9 34-10 56-4v52c-22-6-42-5-56 4" />
+              <path d="M36 34c10-2 20-1 28 3" opacity="0.45" />
+              <path d="M36 46c10-2 20-1 28 3" opacity="0.45" />
+              <path d="M36 58c10-2 20-1 28 3" opacity="0.45" />
+              <path d="M96 37c8-4 18-5 28-3" opacity="0.3" />
+              <path d="M96 49c8-4 18-5 28-3" opacity="0.3" />
+              <path d="M96 61c8-4 18-5 28-3" opacity="0.3" />
+            </svg>
+          </div>
+
+          <dl class="school-card-facts">
+            <div class="fact">
+              <dt>Основана</dt>
+              <dd>1962</dd>
+            </div>
+            <div class="fact">
+              <dt>Героев Советского Союза</dt>
+              <dd>5</dd>
+            </div>
+            <div class="fact">
+              <dt>Классы</dt>
+              <dd>1–11</dd>
+            </div>
+          </dl>
+
+          <figcaption class="school-card-caption">
+            имени Пяти Героев Советского Союза · г. Хабаровск
+          </figcaption>
+        </figure>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Прокрутите вниз</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===== SCROLL PROGRESS ===== -->
+    <div class="scroll-progress" aria-hidden="true" id="scroll-progress"></div>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about reveal-section" id="about">
+      <div class="container">
+        <div class="section-label reveal-up">О нас</div>
+        <h2 class="section-title reveal-up">Школа с историей от 1962 года</h2>
+        <div class="about-grid">
+          <div class="about-card reveal-left">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22V3h20v19"/><path d="M2 5h20"/><path d="M6 3v19"/><path d="M4 9h9v9H4z" opacity="0.6"/></svg>
+            </div>
+            <h3>Миссия</h3>
+            <p>Создать среду, в которой каждый ученик раскрывает свой потенциал и готовится к успешному будущему.</p>
+          </div>
+          <div class="about-card reveal-up">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M5 8h14l-1.5 4H6.5L5 8z"/><path d="M8 12v6"/><path d="M16 12v6"/><path d="M5 22h14"/></svg>
+            </div>
+            <h3>Развитие</h3>
+            <p>Современные программы обучения, профильные классы, кружки и секции на любой вкус.</p>
+          </div>
+          <div class="about-card reveal-right">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.4"/><path d="M2.6 20c.6-3.4 3-5 6.4-5s5.8 1.6 6.4 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.4 15.4c3 0 5 1.5 5 4.6"/></svg>
+            </div>
+            <h3>Сообщество</h3>
+            <p>Дружный коллектив учителей, активные родители и сплочённые ученики — одна большая семья.</p>
+          </div>
+        </div>
+        <div class="about-text reveal-up">
+          <p>
+            МБОУ СОШ №&nbsp;15 имени Пяти Героев Советского Союза основана <strong>06&nbsp;июля 1962&nbsp;года</strong>
+            и является одним из старейших учебных заведений г.&nbsp;Хабаровска. Учредитель — городской округ «Город Хабаровск»
+            в лице управления образования администрации города. Школа расположена по адресу <strong>ул.&nbsp;Серышева, д.&nbsp;53</strong>,
+            занимает четырёхэтажное здание со спортивными залами, современными учебными кабинетами физики, химии, биологии,
+            информатики и библиотекой. В 2024 году в рамках нацпроекта «Образование» получено новое цифровое оборудование.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ADMISSION (ПОСТУПЛЕНИЕ) ===== -->
+    <section class="admission reveal-section" id="admission">
+      <div class="container">
+        <div class="section-label reveal-up">Приёмная кампания</div>
+        <div class="admission-intro reveal-up">
+          <h2 class="section-title">Поступление в 1-й и 10-й классы</h2>
+          <p>
+            Официальный регламент приёма в МБОУ СОШ №&nbsp;15 имени Пяти Героев Советского Союза г.&nbsp;Хабаровска на 2025–2026 и 2026–2027 учебные годы.
+            Электронная подача через региональный портал <strong>uslugi27.ru</strong>, профильные треки старшей школы и интерактивная дорожная карта.
+          </p>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="admission-tabs reveal-up" role="tablist" aria-label="Разделы поступления">
+          <button class="admission-tab active" role="tab" id="tab-grade1" aria-controls="panel-grade1" aria-selected="true" tabindex="0">
+            <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 10v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/><path d="M9 21v-7a3 3 0 0 1 6 0v7"/></svg></span>
+            <span>Приём в 1-й класс</span>
+          </button>
+          <button class="admission-tab" role="tab" id="tab-grade10" aria-controls="panel-grade10" aria-selected="false" tabindex="-1">
+            <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3 1.3 0 2.5 0 3.6-.3"/><path d="M4 4v8"/><path d="M12 10v12"/><path d="M8 16h8"/></svg></span>
+            <span>Профильный 10-й класс</span>
+          </button>
+          <button class="admission-tab" role="tab" id="tab-roadmap" aria-controls="panel-roadmap" aria-selected="false" tabindex="-1">
+            <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/><circle cx="18" cy="12" r="2.4"/><path d="M6 8.4v7.2"/><path d="M6 6h9a3 3 0 0 1 3 3v.6"/><path d="M15.6 12H8.4"/></svg></span>
+            <span>Дорожная карта</span>
+          </button>
+          <button class="admission-tab" role="tab" id="tab-docs" aria-controls="panel-docs" aria-selected="false" tabindex="-1">
+            <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg></span>
+            <span>Документы и микрорайон</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: 1-Й КЛАСС -->
+        <div class="admission-panel active" id="panel-grade1" role="tabpanel" aria-labelledby="tab-grade1">
+          <div class="admission-overview-grid">
+            <div class="admission-stat-box reveal-up" data-delay="0">
+              <div class="admission-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 10v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/><path d="M9 21v-7a3 3 0 0 1 6 0v7"/></svg></div>
+              <div class="admission-stat-val">64 места</div>
+              <div class="admission-stat-lbl">2 первых класса по 32 учащихся на учебный год</div>
+            </div>
+            <div class="admission-stat-box reveal-up" data-delay="1">
+              <div class="admission-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 9h18"/><path d="M12 12l2.5 2.5L12 17l-2.5-2.5z" opacity="0.6"/></svg></div>
+              <div class="admission-stat-val">с 1 апреля</div>
+              <div class="admission-stat-lbl">Старт приёма заявлений с 00:00 на портале uslugi27.ru</div>
+            </div>
+            <div class="admission-stat-box reveal-up" data-delay="2">
+              <div class="admission-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.4"/><path d="M2.6 20c.6-3.4 3-5 6.4-5s5.8 1.6 6.4 5"/><circle cx="17" cy="9" r="2.2"/><path d="M20 19c.4-2 .3-2.6-1.4-3.3"/></svg></div>
+              <div class="admission-stat-val">6,5 – 8 лет</div>
+              <div class="admission-stat-lbl">Возраст ребёнка на 1 сентября текущего года</div>
+            </div>
+            <div class="admission-stat-box reveal-up" data-delay="3">
+              <div class="admission-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h4l1.2-3h7.6L17 11h4"/><path d="M3 11v7h18v-7"/><path d="M8 18v2"/><path d="M16 18v2"/></svg></div>
+              <div class="admission-stat-val">100% питания</div>
+              <div class="admission-stat-lbl">Бесплатное горячее питание для всех младших школьников</div>
+            </div>
+          </div>
+
+          <div class="admission-detail-card reveal-up">
+            <h3 class="admission-detail-title">
+              Этапы приёмной кампании в 1-й класс
+              <span class="badge">Порядок Минпросвещения РФ № 458</span>
+            </h3>
+            <div class="stages-split">
+              <div class="stage-block">
+                <span class="stage-tag">Этап 1 · Закреплённая территория и льготы</span>
+                <h4 class="stage-title">1 апреля – 30 июня</h4>
+                <p class="stage-desc">
+                  Для детей, зарегистрированных на закреплённой за школой территории, а также обладателей первоочередного и преимущественного права.
+                </p>
+                <ul class="stage-features">
+                  <li>Дети военнослужащих и участников СВО</li>
+                  <li>Дети сотрудников полиции, ОВД, ФСИН, МЧС, ФТС</li>
+                  <li>Дети, чьи братья или сёстры уже учатся в СОШ № 15 (преимущественное право)</li>
+                  <li>Регистрация по месту жительства (форма №8) или пребывания (форма №3)</li>
+                </ul>
+              </div>
+
+              <div class="stage-block">
+                <span class="stage-tag alt">Этап 2 · Свободные вакантные места</span>
+                <h4 class="stage-title">6 июля – 5 сентября</h4>
+                <p class="stage-desc">
+                  Для детей, не проживающих на закреплённой за школой территории. Зачисление осуществляется в порядке очерёдности подачи заявлений до заполнения свободных мест.
+                </p>
+                <ul class="stage-features">
+                  <li>Подача заявлений родителями из любых районов г. Хабаровска</li>
+                  <li>Электронно через региональный портал uslugi27.ru или лично в школе</li>
+                  <li>Приказ о зачислении издаётся директором в течение 5 рабочих дней</li>
+                  <li>Сведения о свободных местах публикуются на сайте khb15school.edu.27.ru</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="admission-detail-card reveal-up">
+            <h3 class="admission-detail-title">
+              Организация обучения первоклассников
+              <span class="badge">ФГОС НОО 2021</span>
+            </h3>
+            <div class="stages-split">
+              <div class="stage-block">
+                <span class="stage-tag">Режим и адаптация</span>
+                <h4 class="stage-title">Режим учебной недели</h4>
+                <p class="stage-desc">
+                  Обучение организовано в первую смену. Уроки длятся 40 минут в обоих полугодиях. 1–4 классы учатся 5 дней в неделю, 5–11 классы — 6 дней в неделю.
+                </p>
+                <ul class="stage-features">
+                  <li>Обучение без балльных оценок и домашних заданий в 1 классе</li>
+                  <li>Динамическая пауза и подвижные игры на свежем воздухе</li>
+                  <li>Социально-психологическое сопровождение адаптации первоклассников</li>
+                </ul>
+              </div>
+              <div class="stage-block">
+                <span class="stage-tag alt">Внеурочная деятельность</span>
+                <h4 class="stage-title">Программа «Орлята России»</h4>
+                <p class="stage-desc">
+                  Разнообразные кружки и секции: хореографический ансамбль «Школьный двор», шахматы, спортивные секции, школьный музей и волонтёрские отряды.
+                </p>
+                <ul class="stage-features">
+                  <li>Участие в проектах РДДМ «Движение Первых»</li>
+                  <li>Профориентационный час и научно-творческие проекты</li>
+                  <li>Новые интерактивные комплексы и цифровое оборудование 2024 года</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: ПРОФИЛЬНЫЙ 10-Й КЛАСС -->
+        <div class="admission-panel" id="panel-grade10" role="tabpanel" aria-labelledby="tab-grade10" aria-hidden="true">
+          <div class="admission-detail-card admission-detail-card--lead reveal-up">
+            <h3 class="admission-detail-title">
+              Один многопрофильный 10-й класс: 3 профильные группы
+              <span class="badge">ФГОС СОО · Приказ Минпросвещения РФ № 732</span>
+            </h3>
+            <p class="admission-lead-text">
+              В МБОУ СОШ № 15 открыт <strong>один многопрофильный 10-й класс</strong> с тремя профильными группами. Учебный план сочетает единый базовый компонент (13 обязательных предметов) и углублённое изучение профильных дисциплин (от 2170 до 2516 часов за 2 года обучения).
+            </p>
+            <div class="stages-split">
+              <div class="stage-block">
+                <span class="stage-tag">Сроки приёмной кампании в 10 класс</span>
+                <h4 class="stage-title">Реальный график зачисления</h4>
+                <ul class="stage-features">
+                  <li><strong>7–8 июля</strong> — подача заявлений на участие в индивидуальном отборе и документов</li>
+                  <li><strong>9–10 июля</strong> — работа приёмной и экспертной комиссии, экспертиза документов и рейтингование</li>
+                  <li><strong>11 июля</strong> — издание официального приказа директора МБОУ СОШ № 15 о зачислении</li>
+                </ul>
+              </div>
+              <div class="stage-block">
+                <span class="stage-tag alt">Организация обучения</span>
+                <h4 class="stage-title">Режим старшей школы</h4>
+                <ul class="stage-features">
+                  <li>Шестидневная учебная неделя для 10-го класса</li>
+                  <li>Обучение в 1 смену, оснащённые лабораторные кабинеты физики, химии и информатики</li>
+                  <li>Индивидуальный исследовательский проект и курс «Семьеведение»</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="profiles-grid">
+            <!-- Профиль 1: Технологический -->
+            <div class="profile-card reveal-up" data-delay="0">
+              <div class="profile-header">
+                <span class="profile-badge">Инженерия и IT</span>
+                <div class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+              </div>
+              <h3 class="profile-title">Технологический профиль (инженерная направленность)</h3>
+              <p class="profile-desc">
+                Фундаментальная подготовка будущих инженеров, IT-специалистов, конструкторов и разработчиков.
+              </p>
+              <div class="profile-subjects">
+                <div class="profile-subjects-title">Углублённые предметы:</div>
+                <ul class="profile-subjects-list">
+                  <li>Математика (алгебра, геометрия, начала анализа)</li>
+                  <li>Информатика и программирование</li>
+                  <li>Физика (инженерно-прикладной курс)</li>
+                </ul>
+              </div>
+              <div class="profile-partners">
+                Партнёры: ДВГУПС, ТОГУ, чемпионат WorldSkills Juniors
+              </div>
+            </div>
+
+            <!-- Профиль 2: Социально-экономический -->
+            <div class="profile-card reveal-up" data-delay="1">
+              <div class="profile-header">
+                <span class="profile-badge">Экономика и право</span>
+                <div class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 17h9"/><path d="M5 4v18"/><path d="M18 14l3 3-3 3"/></svg></div>
+              </div>
+              <h3 class="profile-title">Социально-экономический профиль</h3>
+              <p class="profile-desc">
+                Формирование компетенций в области права, аналитики, финансов, менеджмента и предпринимательства.
+              </p>
+              <div class="profile-subjects">
+                <div class="profile-subjects-title">Углублённые предметы:</div>
+                <ul class="profile-subjects-list">
+                  <li>Обществознание (право, экономика, социология)</li>
+                  <li>Профильная математика</li>
+                  <li>История России и всеобщая история</li>
+                </ul>
+              </div>
+              <div class="profile-partners">
+                Победы в олимпиадах ТОГУ по финбезопасности и конкурсе «Хабаровск. НАШ»
+              </div>
+            </div>
+
+            <!-- Профиль 3: Естественно-научный -->
+            <div class="profile-card reveal-up" data-delay="2">
+              <div class="profile-header">
+                <span class="profile-badge">Медицина и био</span>
+                <div class="profile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.66 3.13 3 7 3s7-1.34 7-3V6"/><path d="M12 10v6"/><path d="M9 13h6"/></svg></div>
+              </div>
+              <h3 class="profile-title">Естественно-научный профиль</h3>
+              <p class="profile-desc">
+                Углубленная естественно-научная база для поступления на медицинские, биотехнологические и химические специальности.
+              </p>
+              <div class="profile-subjects">
+                <div class="profile-subjects-title">Углублённые предметы:</div>
+                <ul class="profile-subjects-list">
+                  <li>Химия (углубленный теоретический курс и практикум)</li>
+                  <li>Биология (молекулярная биология и генетика)</li>
+                  <li>Профильная математика</li>
+                </ul>
+              </div>
+              <div class="profile-partners">
+                Цифровые лаборатории нацпроекта «Образование»
+              </div>
+            </div>
+          </div>
+
+          <div class="admission-detail-card reveal-up">
+            <h3 class="admission-detail-title">
+              Критерии индивидуального отбора в 10 профильный класс
+              <span class="badge">Рейтинговая система</span>
+            </h3>
+            <div class="stages-split">
+              <div class="stage-block">
+                <span class="stage-tag">Академические результаты</span>
+                <h4 class="stage-title">ОГЭ и средний балл аттестата</h4>
+                <p class="stage-desc">
+                  Индивидуальный отбор проводится комиссией школы на основе суммы рейтинговых показателей:
+                </p>
+                <ul class="stage-features">
+                  <li>Результаты ОГЭ по обязательным и профильным предметам</li>
+                  <li>Средний балл аттестата об основном общем образовании</li>
+                  <li>Отсутствие академических задолженностей за курс 9 класса</li>
+                </ul>
+              </div>
+
+              <div class="stage-block">
+                <span class="stage-tag alt">Портфолио достижений</span>
+                <h4 class="stage-title">Индивидуальные успехи за 8–9 классы</h4>
+                <p class="stage-desc">
+                  Дополнительные баллы начисляются за подтверждённые достижения муниципального, регионального и федерального уровней:
+                </p>
+                <ul class="stage-features">
+                  <li>Победители и призёры Всероссийской олимпиады школьников (ВсОШ)</li>
+                  <li>Призёры конкурса проектов «Хабаровск. НАШ» и чемпионата «WorldSkills Russia Juniors»</li>
+                  <li>Знак отличия всероссийского физкультурного комплекса ГТО</li>
+                  <li>Волонтёрская деятельность и активное участие в самоуправлении школы</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: ДОРОЖНАЯ КАРТА (ROADMAP) -->
+        <div class="admission-panel" id="panel-roadmap" role="tabpanel" aria-labelledby="tab-roadmap" aria-hidden="true">
+          <div class="admission-detail-card admission-detail-card--lead reveal-up">
+            <h3 class="admission-detail-title">
+              Пошаговая дорожная карта приёмной кампании
+              <span class="badge">Календарный график</span>
+            </h3>
+            <p class="admission-lead-text">
+              Ориентируйтесь по контрольным точкам и срокам, чтобы вовремя подготовить пакет документов и успешно пройти процедуру зачисления.
+            </p>
+          </div>
+
+          <div class="roadmap-timeline">
+            <!-- Step 1 -->
+            <div class="roadmap-item reveal-up" data-delay="0">
+              <div class="roadmap-node">01</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">Январь – Март</span>
+                  <span class="roadmap-target">Будущие 1-е и 10-е классы</span>
+                </div>
+                <h4 class="roadmap-title">Мониторинг, дни открытых дверей и выбор профиля</h4>
+                <p class="roadmap-desc">
+                  Публикация официального плана приёма и локальных актов на официальном сайте школы <strong>khb15school.edu.27.ru</strong>. Родительские собрания, профориентационная диагностика 9-классников в Центре занятости населения г. Хабаровска, выбор профильных предметов ОГЭ.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="roadmap-item reveal-up" data-delay="1">
+              <div class="roadmap-node">02</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">1 апреля – 30 июня</span>
+                  <span class="roadmap-target">1 класс · I этап (Микрорайон и льготы)</span>
+                </div>
+                <h4 class="roadmap-title">Старт приёма заявлений в 1-й класс</h4>
+                <p class="roadmap-desc">
+                  Открытие электронной записи в 00:00 на региональном портале <strong>uslugi27.ru</strong>. Личный приём документов в приёмной директора (ул. Серышева, 53) 1 апреля с 10:00 до 15:00, далее по графику: Пн 14:00–17:30, Вт 14:00–17:30, Сб 10:00–13:00. Приём оригиналов документов, подтверждающих регистрацию и льготы.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="roadmap-item reveal-up" data-delay="2">
+              <div class="roadmap-node">03</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">7–8 июля</span>
+                  <span class="roadmap-target">10 класс · Выпускники 9-х классов</span>
+                </div>
+                <h4 class="roadmap-title">Подача заявлений в профильный 10 класс</h4>
+                <p class="roadmap-desc">
+                  После получения аттестатов об основном общем образовании выпускники 9-х классов подают заявления на индивидуальный отбор в одну из трёх профильных групп (технологическую, социально-экономическую или естественно-научную) вместе с оригиналами документов, справкой о результатах ОГЭ и портфолио.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="roadmap-item reveal-up" data-delay="3">
+              <div class="roadmap-node">04</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">9–10 июля (комиссия) · 11 июля (приказ)</span>
+                  <span class="roadmap-target">Приёмная комиссия школы</span>
+                </div>
+                <h4 class="roadmap-title">Работа комиссии и приказ о зачислении в 10 класс</h4>
+                <p class="roadmap-desc">
+                  <strong>9–10 июля</strong> — экспертная комиссия МБОУ СОШ № 15 проводит экспертизу документов, анализирует баллы ОГЭ и портфолио, формирует рейтинговые списки. <strong>11 июля</strong> издаётся официальный приказ директора Новакова Ю.М. о зачислении в 10 класс.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="roadmap-item reveal-up" data-delay="4">
+              <div class="roadmap-node">05</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">6 июля – 5 сентября</span>
+                  <span class="roadmap-target">1 класс · II этап & Свободные места 10 кл.</span>
+                </div>
+                <h4 class="roadmap-title">Приём на свободные вакантные места</h4>
+                <p class="roadmap-desc">
+                  Подача заявлений в 1-й класс для детей, проживающих не на закреплённой территории (из любых районов г. Хабаровска). Зачисление на вакантные места до момента их полного заполнения. Оформление приказа о зачислении в течение 5 рабочих дней.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="roadmap-item reveal-up" data-delay="5">
+              <div class="roadmap-node">06</div>
+              <div class="roadmap-content">
+                <div class="roadmap-meta">
+                  <span class="roadmap-date">Конец августа – 1 сентября</span>
+                  <span class="roadmap-target">Все зачисленные школьники и родители</span>
+                </div>
+                <h4 class="roadmap-title">Адаптационные встречи, учебники и День знаний</h4>
+                <p class="roadmap-desc">
+                  Организационные родительские собрания, знакомство с классными руководителями, выдача бесплатных учебников из фонда школьной библиотеки (фонд свыше 22&nbsp;тысяч единиц). Праздничная торжественная линейка 1 сентября.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: ДОКУМЕНТЫ И МИКРОРАЙОН -->
+        <div class="admission-panel" id="panel-docs" role="tabpanel" aria-labelledby="tab-docs" aria-hidden="true">
+          <div class="docs-territory-grid">
+            <!-- Documents Left Column -->
+            <div class="docs-col reveal-left">
+              <div class="admission-detail-card">
+                <h3 class="admission-detail-title">
+                  Пакет обязательных документов
+                  <span class="badge">ФЗ № 273-ФЗ</span>
+                </h3>
+                <ul class="docs-checklist">
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 12h6"/><path d="M9 16h6"/></svg></span>
+                    <div>
+                      <strong>Заявление установленного образца</strong>
+                      <p class="docs-note">Заполняется родителем (законным представителем) на портале uslugi27.ru или очно в приёмной директора.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.4"/><path d="M6 17c.7-2 2-2.6 3-2.6s2.3.6 3 2.6"/><path d="M15 9h4"/><path d="M15 13h4"/></svg></span>
+                    <div>
+                      <strong>Паспорт заявителя</strong>
+                      <p class="docs-note">Оригинал и копия документа, удостоверяющего личность родителя / законного представителя ребёнка.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 12h6"/><path d="M9 16h4"/></svg></span>
+                    <div>
+                      <strong>Свидетельство о рождении ребёнка</strong>
+                      <p class="docs-note">Оригинал и копия (для поступающих в 10 класс — паспорт учащегося: страницы 2–3 и отметка о регистрации).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg></span>
+                    <div>
+                      <strong>Документ о регистрации по адресу</strong>
+                      <p class="docs-note">Свидетельство о регистрации по месту жительства (форма №8) или пребывания (форма №3) на закреплённой территории.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 10v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/><path d="M9 21v-7a3 3 0 0 1 6 0v7"/></svg></span>
+                    <div>
+                      <strong>Аттестат об основном общем образовании</strong>
+                      <p class="docs-note">Оригинал аттестата за 9 класс и справка с результатами ОГЭ (для поступления в профильный 10 класс).</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.4"/><path d="M9 13.5 7.5 21 12 18.5 16.5 21 15 13.5"/></svg></span>
+                    <div>
+                      <strong>Подтверждение льгот и портфолио</strong>
+                      <p class="docs-note">Справки с места службы военнослужащих/сотрудников ОВД, справка об обучении старших детей, грамоты олимпиад и ГТО.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="docs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                    <div>
+                      <strong>СНИЛС родителя и ребёнка + Согласие</strong>
+                      <p class="docs-note">Для оформления согласия на обработку персональных данных (152-ФЗ) и бесплатного школьного питания.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Territory Right Column -->
+            <div class="territory-col reveal-right">
+              <div class="admission-detail-card">
+                <h3 class="admission-detail-title">
+                  Закреплённая территория школы
+                  <span class="badge">Постановление администрации г. Хабаровска</span>
+                </h3>
+                <p class="territory-intro">
+                  Дети, зарегистрированные по следующим адресам, зачисляются в МБОУ СОШ №&nbsp;15 на первом этапе приёмной кампании:
+                </p>
+
+                <div class="territory-streets-card">
+                  <strong class="territory-streets-title">Улицы закреплённого микрорайона:</strong>
+                  <div class="territory-streets-list">
+                    <span class="territory-street-tag">ул. Серышева, 35, 43, 72, 74, 76, 76а, 80, 88</span>
+                    <span class="territory-street-tag">Амурский бульвар, 57, 59, 59а</span>
+                    <span class="territory-street-tag">ул. Лейтенанта Шмидта, 34, 38, 38а, 40, 40б</span>
+                    <span class="territory-street-tag">ул. Льва Толстого, 47, 48–58</span>
+                    <span class="territory-street-tag">ул. Некрасова, 50, 52, 54, 64–70, 74</span>
+                    <span class="territory-street-tag">ул. Яшина, 52, 54, 62, 70, 74, 75/1, 80, 83, 87а</span>
+                    <span class="territory-street-tag">ул. Станционная, 1–5, 15–31</span>
+                    <span class="territory-street-tag">ул. Первомайская, 18, 27</span>
+                    <span class="territory-street-tag">ул. Марсовая, 16</span>
+                    <span class="territory-street-tag">ул. Герасимова (кроме д. 4, 5, 36, 37, 38)</span>
+                  </div>
+                </div>
+
+                <div class="territory-contacts">
+                  <strong class="territory-contacts-title">Контакты приёмной комиссии:</strong>
+                  <p>
+                    Директор: <strong>Новаков Юрий Михайлович</strong><br />
+                    Телефон для справок: <a href="tel:+74212566094" class="territory-contacts-link">+7 (4212) 56-60-94</a><br />
+                    Адрес приёма: 680021, г. Хабаровск, ул. Серышева, д. 53
+                  </p>
+                  <p>
+                    График личного приёма: Пн 14:00–17:30, Вт 14:00–17:30, Сб 10:00–13:00 (приёмная директора).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Callout Bar -->
+        <div class="admission-action-bar reveal-up">
+          <div class="admission-action-text">
+            <h4>Готовы подать заявление?</h4>
+            <p>Воспользуйтесь региональным порталом государственных услуг Хабаровского края или свяжитесь со школой.</p>
+          </div>
+          <div class="admission-action-btns">
+            <a href="https://uslugi27.ru" target="_blank" rel="noopener" class="btn btn-primary">Подать через uslugi27.ru</a>
+            <a href="tel:+74212566094" class="btn btn-outline">Позвонить: 56-60-94</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== NUMBERS ===== -->
+    <section class="numbers reveal-section" id="numbers">
+      <div class="container">
+        <div class="section-label reveal-up">В цифрах</div>
+        <h2 class="section-title reveal-up">Факты о школе</h2>
+        <div class="stats-grid">
+          <div class="stat-card reveal-up" data-delay="0">
+            <div class="stat-num" data-target="62">0</div>
+            <div class="stat-unit">+</div>
+            <div class="stat-label">лет работы</div>
+          </div>
+          <div class="stat-card reveal-up" data-delay="1">
+            <div class="stat-num" data-target="22">0</div>
+            <div class="stat-unit"></div>
+            <div class="stat-label">учебных кабинета</div>
+          </div>
+          <div class="stat-card reveal-up" data-delay="2">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-unit"></div>
+            <div class="stat-label">смены обучения</div>
+          </div>
+          <div class="stat-card reveal-up" data-delay="3">
+            <div class="stat-num" data-target="1962">0</div>
+            <div class="stat-unit"></div>
+            <div class="stat-label">год основания</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SCHEDULE (РАСПИСАНИЕ ЗВОНКОВ) ===== -->
+    <section class="schedule reveal-section" id="schedule">
+      <div class="container">
+        <div class="section-label reveal-up">Расписание</div>
+        <h2 class="section-title reveal-up">Расписание звонков</h2>
+        <div class="schedule-meta reveal-up">
+          <p>Продолжительность урока: 40 минут в обоих полугодиях. 1–4 классы — пятидневная, 5–11 классы — шестидневная учебная неделя.</p>
+        </div>
+        <div class="schedule-days">
+          <div class="schedule-day reveal-left">
+            <h3 class="schedule-day-title">Понедельник</h3>
+            <div class="schedule-shifts">
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">1 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>8:00</td><td>8:30</td></tr>
+                    <tr><td>2</td><td>8:35</td><td>9:15</td></tr>
+                    <tr><td>3</td><td>9:25</td><td>10:05</td></tr>
+                    <tr><td>4</td><td>10:20</td><td>11:00</td></tr>
+                    <tr><td>5</td><td>11:15</td><td>11:55</td></tr>
+                    <tr><td>6</td><td>12:00</td><td>12:40</td></tr>
+                    <tr><td>7</td><td>12:45</td><td>13:25</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">2 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>13:40</td><td>14:10</td></tr>
+                    <tr><td>2</td><td>14:25</td><td>15:05</td></tr>
+                    <tr><td>3</td><td>15:20</td><td>16:00</td></tr>
+                    <tr><td>4</td><td>16:05</td><td>16:45</td></tr>
+                    <tr><td>5</td><td>16:50</td><td>17:30</td></tr>
+                    <tr><td>6</td><td>17:35</td><td>18:15</td></tr>
+                    <tr><td>7</td><td>18:20</td><td>19:00</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-day reveal-right">
+            <h3 class="schedule-day-title">Вторник</h3>
+            <div class="schedule-shifts">
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">1 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>8:15</td><td>8:55</td></tr>
+                    <tr><td>2</td><td>9:05</td><td>9:45</td></tr>
+                    <tr><td>3</td><td>10:05</td><td>10:45</td></tr>
+                    <tr><td>4</td><td>11:05</td><td>11:45</td></tr>
+                    <tr><td>5</td><td>11:50</td><td>12:30</td></tr>
+                    <tr><td>6</td><td>12:35</td><td>13:15</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">2 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>14:00</td><td>14:40</td></tr>
+                    <tr><td>2</td><td>14:55</td><td>15:35</td></tr>
+                    <tr><td>3</td><td>15:45</td><td>16:25</td></tr>
+                    <tr><td>4</td><td>16:30</td><td>17:10</td></tr>
+                    <tr><td>5</td><td>17:15</td><td>17:55</td></tr>
+                    <tr><td>6</td><td>18:00</td><td>18:40</td></tr>
+                  </tbody>
+                </table>
+                <p class="schedule-note">13:20 – 14:00 — совещание</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-day reveal-left">
+            <h3 class="schedule-day-title">Среда – пятница</h3>
+            <div class="schedule-shifts">
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">1 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>8:15</td><td>8:55</td></tr>
+                    <tr><td>2</td><td>9:05</td><td>9:45</td></tr>
+                    <tr><td>3</td><td>10:05</td><td>10:45</td></tr>
+                    <tr><td>4</td><td>11:05</td><td>11:45</td></tr>
+                    <tr><td>5</td><td>11:50</td><td>12:30</td></tr>
+                    <tr><td>6</td><td>12:35</td><td>13:15</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">2 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>13:30</td><td>14:10</td></tr>
+                    <tr><td>2</td><td>14:25</td><td>15:05</td></tr>
+                    <tr><td>3</td><td>15:15</td><td>15:55</td></tr>
+                    <tr><td>4</td><td>16:00</td><td>16:40</td></tr>
+                    <tr><td>5</td><td>16:45</td><td>17:25</td></tr>
+                    <tr><td>6</td><td>17:30</td><td>18:10</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-day reveal-right">
+            <h3 class="schedule-day-title">Суббота</h3>
+            <div class="schedule-shifts">
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">1 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>8:15</td><td>8:55</td></tr>
+                    <tr><td>2</td><td>9:00</td><td>9:40</td></tr>
+                    <tr><td>3</td><td>9:45</td><td>10:25</td></tr>
+                    <tr><td>4</td><td>10:35</td><td>11:15</td></tr>
+                    <tr><td>5</td><td>11:20</td><td>12:00</td></tr>
+                    <tr><td>6</td><td>12:05</td><td>12:45</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="schedule-shift-block">
+                <h4 class="schedule-shift-head">2 смена</h4>
+                <table class="schedule-table schedule-table--day">
+                  <thead>
+                    <tr><th>Урок</th><th>Начало</th><th>Окончание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1</td><td>12:05</td><td>12:45</td></tr>
+                    <tr><td>2</td><td>12:50</td><td>13:30</td></tr>
+                    <tr><td>3</td><td>13:40</td><td>14:20</td></tr>
+                    <tr><td>4</td><td>14:25</td><td>15:05</td></tr>
+                    <tr><td>5</td><td>15:10</td><td>15:50</td></tr>
+                    <tr><td>6</td><td>15:55</td><td>16:35</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWS ===== -->
+    <section class="news reveal-section" id="news">
+      <div class="container">
+        <div class="section-label reveal-up">Новости</div>
+        <h2 class="section-title reveal-up">Новости школы</h2>
+        <div class="news-grid">
+          <article class="news-card news-card--featured reveal-left">
+            <div class="news-card-img">
+              <span class="news-cat">Абитуриентам</span>
+            </div>
+            <div class="news-card-body">
+              <span class="news-date">09 декабря 2025</span>
+              <h3>Военная академия им. А.В. Хрулёва приглашает абитуриентов</h3>
+              <p>Военная академия военно-технического обеспечения имени генерала армии А.В. Хрулёва открывает набор и приглашает абитуриентов к поступлению.</p>
+              <a href="https://khb15school.edu.27.ru/?news=53" target="_blank" rel="noopener" class="news-link">Читать далее <span class="news-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
+            </div>
+          </article>
+          <article class="news-card reveal-up" data-delay="1">
+            <div class="news-card-img">
+              <span class="news-cat">Финансовая грамотность</span>
+            </div>
+            <div class="news-card-body">
+              <span class="news-date">15 ноября 2025</span>
+              <h3>В школе №15 мы учим думать о будущем</h3>
+              <p>МБОУ СОШ №15 успешно завершила 6-й этап Всероссийской просветительской эстафеты «Мои финансы».</p>
+              <a href="https://khb15school.edu.27.ru/?news=52" target="_blank" rel="noopener" class="news-link">Читать далее <span class="news-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
+            </div>
+          </article>
+          <article class="news-card reveal-up" data-delay="2">
+            <div class="news-card-img">
+              <span class="news-cat">Поступление в вузы</span>
+            </div>
+            <div class="news-card-body">
+              <span class="news-date">08 ноября 2025</span>
+              <h3>Список ВУЗов Министерства обороны России</h3>
+              <p>Опубликован список высших учебных заведений Министерства обороны России для поступления выпускников.</p>
+              <a href="https://khb15school.edu.27.ru/?news=51" target="_blank" rel="noopener" class="news-link">Читать далее <span class="news-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
+            </div>
+          </article>
+          <article class="news-card reveal-right" data-delay="1">
+            <div class="news-card-img">
+              <span class="news-cat">События школы</span>
+            </div>
+            <div class="news-card-body">
+              <span class="news-date">29 сентября 2025</span>
+              <h3>Решаем всей страной до 5 октября!</h3>
+              <p>Торопитесь создать праздник на ваших очных площадках. Участвовать может любой желающий: дети, учителя и родители! Успейте до 5 октября.</p>
+              <a href="https://khb15school.edu.27.ru/?news=50" target="_blank" rel="noopener" class="news-link">Читать далее <span class="news-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STAFF ===== -->
+    <section class="staff reveal-section" id="staff">
+      <div class="container">
+        <div class="section-label reveal-up">Команда</div>
+        <h2 class="section-title reveal-up">Педагоги школы</h2>
+        <div class="staff-grid">
+          <div class="staff-card reveal-up" data-delay="0">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>НЮ</span>
+              </div>
+              <h3>Новаков Юрий Михайлович</h3>
+              <p>Директор школы</p>
+            </div>
+            <div class="staff-badge">Председатель педсовета</div>
+          </div>
+          <div class="staff-card reveal-up" data-delay="1">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>ФГ</span>
+              </div>
+              <h3>Фирсова Галина Николаевна</h3>
+              <p>Учитель русского языка и литературы</p>
+            </div>
+            <div class="staff-badge">Высшая категория</div>
+          </div>
+          <div class="staff-card reveal-up" data-delay="2">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>ВН</span>
+              </div>
+              <h3>Веретенникова Наталья Дмитриевна</h3>
+              <p>Учитель русского языка и литературы</p>
+            </div>
+            <div class="staff-badge">Учитель</div>
+          </div>
+          <div class="staff-card reveal-up" data-delay="3">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>ШЕ</span>
+              </div>
+              <h3>Шумилкин Евгений Геннадьевич</h3>
+              <p>Учитель физики</p>
+            </div>
+            <div class="staff-badge">Учитель</div>
+          </div>
+          <div class="staff-card reveal-up" data-delay="4">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>БТ</span>
+              </div>
+              <h3>Буканова Татьяна Юрьевна</h3>
+              <p>Учитель математики</p>
+            </div>
+            <div class="staff-badge">Учитель</div>
+          </div>
+          <div class="staff-card reveal-up" data-delay="5">
+            <div class="staff-info">
+              <div class="staff-avatar">
+                <span>СЕ</span>
+              </div>
+              <h3>Серебрякова Елизавета Анатольевна</h3>
+              <p>Учитель истории и обществознания</p>
+            </div>
+            <div class="staff-badge">Учитель</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== USEFUL LINKS (ПОЛЕЗНЫЕ ССЫЛКИ) ===== -->
+    <section class="links reveal-section" id="links">
+      <div class="container">
+        <div class="section-label reveal-up">Ресурсы</div>
+        <h2 class="section-title reveal-up">Полезные ссылки</h2>
+        <div class="links-grid">
+          <a href="https://pnu.edu.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="0">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5"/><path d="M5 10v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/><path d="M9 21v-7a3 3 0 0 1 6 0v7"/></svg></span><span>Тихоокеанский государственный университет</span>
+          </a>
+          <a href="http://fipi.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="1">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg></span><span>ФИПИ</span>
+          </a>
+          <a href="https://minobrnauki.gov.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="2">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6l6 6v-6a3 3 0 0 0-6 0z"/></svg></span><span>Министерство образования и науки РФ</span>
+          </a>
+          <a href="https://minobr.khabkrai.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="3">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6l6 6v-6a3 3 0 0 0-6 0z"/></svg></span><span>Министерство образования Хабаровского края</span>
+          </a>
+          <a href="http://edu.khabarovskadm.ru/news/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="4">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 21V9l6-4 6 4"/><path d="M9 5v16"/><path d="M15 9v12"/><path d="M21 21V6l-3-2-3 2"/></svg></span><span>Управление образования г. Хабаровска</span>
+          </a>
+          <a href="http://www.ippk.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="5">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></span><span>Хабаровский краевой институт (ХК ИРО)</span>
+          </a>
+          <a href="http://www.edu.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="6">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span>Российское образование</span>
+          </a>
+          <a href="http://dnevnik.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="7">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>Электронный журнал «Дневник.RU»</span>
+          </a>
+          <a href="http://gosuslugi.ru/" target="_blank" rel="noopener" class="link-card reveal-up" data-delay="8">
+            <span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"/><path d="M3 12h18"/><path d="M12 4a13 13 0 0 1 0 16"/><path d="M12 4a13 13 0 0 0 0 16"/></svg></span><span>Единый портал государственных услуг</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact reveal-section" id="contact">
+      <div class="container">
+        <div class="section-label reveal-up">Связь с нами</div>
+        <h2 class="section-title reveal-up">Контакты и приёмная</h2>
+        <div class="contact-layout">
+          <div class="contact-info reveal-left">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div>
+                <strong>Адрес</strong>
+                <p>680021, г. Хабаровск, ул. Серышева, д. 53</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <div>
+                <strong>Телефон / факс</strong>
+                <p><a href="tel:+74212566094">+7 (4212) 56-60-94</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div>
+                <strong>E-mail</strong>
+                <p><a href="mailto:habar-soch15@mail.ru">habar-soch15@mail.ru</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+              <div>
+                <strong>Режим работы</strong>
+                <p>Пн–Пт: 8:00–19:30, Сб: 8:00–16:30</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form reveal-right" novalidate id="contact-form">
+            <h3>Напишите нам</h3>
+            <div class="form-group">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" placeholder="Иван Иванов" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="example@mail.ru" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" rows="4" placeholder="Ваш вопрос или предложение..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Отправить сообщение</button>
+            <p class="form-success" id="form-success" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-num">15</span>
+          <div>
+            <div class="footer-title">МБОУ СОШ № 15</div>
+            <div class="footer-sub">имени Пяти Героев Советского Союза · г. Хабаровск</div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#about">О школе</a>
+          <a href="#admission">Поступление</a>
+          <a href="#schedule">Звонки</a>
+          <a href="#news">Новости</a>
+          <a href="#links">Полезные ссылки</a>
+          <a href="#staff">Педагоги</a>
+          <a href="#contact">Контакты</a>
+          <a href="https://khb15school.edu.27.ru/" target="_blank" rel="noopener">Официальный сайт</a>
+        </div>
+        <div class="footer-copy">© 2026 МБОУ СОШ № 15 · <a href="mailto:habar-soch15@mail.ru">habar-soch15@mail.ru</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="access-toggle" id="access-toggle" type="button" aria-pressed="false" aria-label="Версия для слабовидящих">
+    <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m21 21-4.9-4.9"/><path d="M10.5 8v5"/><path d="M8 10.5h5"/></svg></span> <span class="access-toggle-label">Версия для слабовидящих</span>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
