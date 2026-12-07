@@ -98,7 +98,16 @@ function animateCounter(el, target, duration = 1800) {
   requestAnimationFrame(step);
 }
 
-const statNums = document.querySelectorAll('.stat-num[data-target]');
+function getSchoolAge() {
+  const founded = new Date(1962, 6, 6); // 6 июля 1962 (месяц 0-based)
+  const now = new Date();
+  let age = now.getFullYear() - founded.getFullYear();
+  const m = now.getMonth() - founded.getMonth();
+  if (m < 0 || (m === 0 && now.getDate() < founded.getDate())) age--;
+  return age;
+}
+
+const statNums = document.querySelectorAll('.stat-num[data-target], .stat-num[data-dynamic-age]');
 let countersStarted = false;
 
 const counterObserver = new IntersectionObserver(
@@ -108,7 +117,9 @@ const counterObserver = new IntersectionObserver(
     if (!anyVisible) return;
     countersStarted = true;
     statNums.forEach(el => {
-      const target = parseInt(el.dataset.target, 10);
+      const target = el.hasAttribute('data-dynamic-age')
+        ? getSchoolAge()
+        : parseInt(el.dataset.target, 10);
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
         el.textContent = target;
       } else {
